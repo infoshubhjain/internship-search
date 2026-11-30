@@ -604,6 +604,11 @@
     "discovered_on": "2026-10-31",
     "jobs_at_discovery": 88
   },
+  "greenhouse:capitaltg": {
+    "company": "Capital Technology Group",
+    "discovered_on": "2026-11-30",
+    "jobs_at_discovery": 17
+  },
   "greenhouse:capstoneinvestmentadvisors": {
     "company": "Capstone Investment Advisors",
     "discovered_on": "2026-10-10",

@@ -1817,6 +1817,12 @@
     "site": "Campus",
     "tenant": "sunlife"
   },
+  "sunlife|wd3|experienced": {
+    "company": "Sunlife",
+    "datacenter": "wd3",
+    "site": "experienced",
+    "tenant": "sunlife"
+  },
   "swa|wd1|external": {
     "company": "Swa",
     "datacenter": "wd1",
