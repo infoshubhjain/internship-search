@@ -444,6 +444,11 @@
     "discovered_on": "2026-09-25",
     "jobs_at_discovery": 352
   },
+  "ashby:standinsurance": {
+    "company": "Stand Insurance",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 17
+  },
   "ashby:steel": {
     "company": "Steel",
     "discovered_on": "2026-10-21",
@@ -704,6 +709,11 @@
     "discovered_on": "2026-11-25",
     "jobs_at_discovery": 5
   },
+  "greenhouse:engelhart": {
+    "company": "Engelhart",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 10
+  },
   "greenhouse:enova": {
     "company": "Enova International",
     "discovered_on": "2026-09-30",
@@ -788,6 +798,11 @@
     "company": "Graviton",
     "discovered_on": "2026-10-21",
     "jobs_at_discovery": 24
+  },
+  "greenhouse:gusto": {
+    "company": "Gusto, Inc.",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 81
   },
   "greenhouse:hivefinancialsystems": {
     "company": "Hive Financial Systems",
@@ -893,6 +908,11 @@
     "company": "Mercury",
     "discovered_on": "2026-09-21",
     "jobs_at_discovery": 65
+  },
+  "greenhouse:moloco": {
+    "company": "Moloco",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 52
   },
   "greenhouse:muonspace": {
     "company": "Muon Space",
@@ -1129,6 +1149,11 @@
     "discovered_on": "2026-10-10",
     "jobs_at_discovery": 7
   },
+  "greenhouse:tensordyne": {
+    "company": "Tensordyne",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 27
+  },
   "greenhouse:tenstorrentuniversity": {
     "company": "Tenstorrent",
     "discovered_on": "2026-10-24",
@@ -1173,6 +1198,11 @@
     "company": "Twitch",
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 58
+  },
+  "greenhouse:uberfreight": {
+    "company": "Uber Freight",
+    "discovered_on": "2026-12-02",
+    "jobs_at_discovery": 83
   },
   "greenhouse:vardaspace": {
     "company": "Varda Space Industries",

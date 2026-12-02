@@ -1583,11 +1583,23 @@
     "site": "q2",
     "tenant": "q2ebanking"
   },
+  "qtsdatacenters|wd5|qts": {
+    "company": "QTS",
+    "datacenter": "wd5",
+    "site": "qts",
+    "tenant": "qtsdatacenters"
+  },
   "quickenloans|wd5|rocket_careers": {
     "company": "Rocket Companies",
     "datacenter": "wd5",
     "site": "rocket_careers",
     "tenant": "quickenloans"
+  },
+  "racetrac|wd5|ssc": {
+    "company": "RaceTrac",
+    "datacenter": "wd5",
+    "site": "ssc",
+    "tenant": "racetrac"
   },
   "radiancetech|wd12|radiance_external": {
     "company": "Radiance Technologies",
@@ -1732,6 +1744,12 @@
     "datacenter": "wd1",
     "site": "SignetCorporateCareers",
     "tenant": "signetjewelers"
+  },
+  "simonsfoundation|wd1|simonsfoundationcareers": {
+    "company": "Simons Foundation",
+    "datacenter": "wd1",
+    "site": "simonsfoundationcareers",
+    "tenant": "simonsfoundation"
   },
   "slihrms|wd3|careers": {
     "company": "AtkinsR\u00e9alis",
@@ -1930,6 +1948,12 @@
     "datacenter": "wd1",
     "site": "tjx_external",
     "tenant": "tjx"
+  },
+  "tmnas|wd5|externalcareerstmnas": {
+    "company": "Tokio Marine North America Services",
+    "datacenter": "wd5",
+    "site": "externalcareerstmnas",
+    "tenant": "tmnas"
   },
   "tmobile|wd1|external": {
     "company": "T-Mobile",
