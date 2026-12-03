@@ -174,6 +174,11 @@
     "discovered_on": "2026-10-28",
     "jobs_at_discovery": 684
   },
+  "ashby:fab2": {
+    "company": "Atomic Semi",
+    "discovered_on": "2026-12-03",
+    "jobs_at_discovery": 55
+  },
   "ashby:first-resonance": {
     "company": "First Resonance",
     "discovered_on": "2026-11-23",
@@ -789,6 +794,11 @@
     "discovered_on": "2026-10-02",
     "jobs_at_discovery": 130
   },
+  "greenhouse:gofundme": {
+    "company": "GoFundMe",
+    "discovered_on": "2026-12-03",
+    "jobs_at_discovery": 28
+  },
   "greenhouse:graphcore-early-careers": {
     "company": "Graphcore",
     "discovered_on": "2026-10-29",
@@ -988,6 +998,11 @@
     "company": "Perpay",
     "discovered_on": "2026-09-21",
     "jobs_at_discovery": 18
+  },
+  "greenhouse:podium81": {
+    "company": "Podium",
+    "discovered_on": "2026-12-03",
+    "jobs_at_discovery": 68
   },
   "greenhouse:point72": {
     "company": "Cubist Systematic Strategies",

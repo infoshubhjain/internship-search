@@ -1643,6 +1643,12 @@
     "site": "LexisNexisLegal",
     "tenant": "relx"
   },
+  "renishaw|wd3|renishaw": {
+    "company": "Renishaw",
+    "datacenter": "wd3",
+    "site": "Renishaw",
+    "tenant": "renishaw"
+  },
   "revvity|wd103|external": {
     "company": "Revvity",
     "datacenter": "wd103",
@@ -1906,6 +1912,12 @@
     "datacenter": "wd1",
     "site": "tencent_careers",
     "tenant": "tencent"
+  },
+  "texascapitalbank|wd12|careers": {
+    "company": "Texas Capital Bank",
+    "datacenter": "wd12",
+    "site": "Careers",
+    "tenant": "texascapitalbank"
   },
   "thales|wd3|careers": {
     "company": "Thales",
