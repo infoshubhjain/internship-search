@@ -137,6 +137,12 @@
     "site": "careers",
     "tenant": "amgen"
   },
+  "andersonsinc|wd1|theandersonscareers": {
+    "company": "The Andersons",
+    "datacenter": "wd1",
+    "site": "TheAndersonsCareers",
+    "tenant": "andersonsinc"
+  },
   "aoins|wd5|autoowners": {
     "company": "Aoins",
     "datacenter": "wd5",
