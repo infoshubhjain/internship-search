@@ -459,6 +459,11 @@
     "discovered_on": "2026-12-02",
     "jobs_at_discovery": 17
   },
+  "ashby:starfish-space-inc": {
+    "company": "Starfish Space",
+    "discovered_on": "2026-12-05",
+    "jobs_at_discovery": 14
+  },
   "ashby:steel": {
     "company": "Steel",
     "discovered_on": "2026-10-21",
@@ -1104,6 +1109,11 @@
     "discovered_on": "2026-11-20",
     "jobs_at_discovery": 16
   },
+  "greenhouse:sevenresearch": {
+    "company": "Seven Research",
+    "discovered_on": "2026-12-05",
+    "jobs_at_discovery": 16
+  },
   "greenhouse:sharkninjaoperatingllc": {
     "company": "SharkNinja",
     "discovered_on": "2026-11-24",
@@ -1169,6 +1179,11 @@
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 140
   },
+  "greenhouse:tactilemedical": {
+    "company": "Tactile Medical",
+    "discovered_on": "2026-12-05",
+    "jobs_at_discovery": 67
+  },
   "greenhouse:tanium": {
     "company": "Tanium",
     "discovered_on": "2026-09-11",
@@ -1188,6 +1203,11 @@
     "company": "Tenstorrent",
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 12
+  },
+  "greenhouse:terrapowerllc": {
+    "company": "TerraPower",
+    "discovered_on": "2026-12-05",
+    "jobs_at_discovery": 107
   },
   "greenhouse:testnisc": {
     "company": "National Information Solutions Cooperative",

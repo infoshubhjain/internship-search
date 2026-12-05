@@ -593,6 +593,12 @@
     "site": "cox_external_career_site_1",
     "tenant": "cox"
   },
+  "cranecompany|wd5|careers": {
+    "company": "Crane Co.",
+    "datacenter": "wd5",
+    "site": "Careers",
+    "tenant": "cranecompany"
+  },
   "crowdstrike|wd5|crowdstrikecareers": {
     "company": "CrowdStrike",
     "datacenter": "wd5",
@@ -718,6 +724,12 @@
     "datacenter": "wd5",
     "site": "External_Career",
     "tenant": "elanco"
+  },
+  "elevancehealth|wd1|ant": {
+    "company": "CareBridge",
+    "datacenter": "wd1",
+    "site": "ANT",
+    "tenant": "elevancehealth"
   },
   "elevancehealth|wd1|elv-et": {
     "company": "Elevance Health",
@@ -1421,6 +1433,12 @@
     "site": "Nationwide_Career",
     "tenant": "nationwide"
   },
+  "ncr|wd1|ext_us": {
+    "company": "NCR Voyix",
+    "datacenter": "wd1",
+    "site": "ext_us",
+    "tenant": "ncr"
+  },
   "nebraskablue|wd1|bcbsne": {
     "company": "BlueCross BlueShield of Nebraska",
     "datacenter": "wd1",
@@ -1480,6 +1498,12 @@
     "datacenter": "wd5",
     "site": "NVIDIAExternalCareerSite",
     "tenant": "nvidia"
+  },
+  "oclc|wd1|oclc_careers": {
+    "company": "OCLC",
+    "datacenter": "wd1",
+    "site": "OCLC_Careers",
+    "tenant": "oclc"
   },
   "oshkoshcorporation|wd5|oshkosh": {
     "company": "Oshkoshcorporation",
@@ -1570,6 +1594,12 @@
     "datacenter": "wd1",
     "site": "poet",
     "tenant": "poet"
+  },
+  "proofpoint|wd5|proofpointcareers": {
+    "company": "Proofpoint",
+    "datacenter": "wd5",
+    "site": "proofpointcareers",
+    "tenant": "proofpoint"
   },
   "ptc|wd1|ptc": {
     "company": "PTC",
@@ -2021,6 +2051,12 @@
     "site": "jobs",
     "tenant": "ttmtech"
   },
+  "ucar|wd5|ucar_careers": {
+    "company": "University Corporation for Atmospheric Research",
+    "datacenter": "wd5",
+    "site": "UCAR_Careers",
+    "tenant": "ucar"
+  },
   "uline|wd1|uline_careers": {
     "company": "Uline",
     "datacenter": "wd1",
@@ -2056,6 +2092,12 @@
     "datacenter": "wd1",
     "site": "US_Bank_Careers",
     "tenant": "usbank"
+  },
+  "usfoods|wd1|usfoodscareersexternal": {
+    "company": "US Foods",
+    "datacenter": "wd1",
+    "site": "usfoodscareersExternal",
+    "tenant": "usfoods"
   },
   "vanguard|wd5|contractors_restricted": {
     "company": "Vanguard",
