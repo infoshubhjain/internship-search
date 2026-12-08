@@ -77,6 +77,12 @@
     "site": "sourcing_event",
     "tenant": "allstate"
   },
+  "ally|wd1|ally": {
+    "company": "Ally",
+    "datacenter": "wd1",
+    "site": "Ally",
+    "tenant": "ally"
+  },
   "altera|wd1|altera": {
     "company": "Altera",
     "datacenter": "wd1",
@@ -353,6 +359,12 @@
     "site": "bh_externalcareers",
     "tenant": "brevanhoward"
   },
+  "bristolmyerssquibb|wd5|bms": {
+    "company": "Bristol Myers Squibb",
+    "datacenter": "wd5",
+    "site": "bms",
+    "tenant": "bristolmyerssquibb"
+  },
   "brunswick|wd1|search": {
     "company": "Brunswick",
     "datacenter": "wd1",
@@ -556,6 +568,12 @@
     "datacenter": "wd1",
     "site": "careers_us",
     "tenant": "conagrabrands"
+  },
+  "cooperstandard|wd1|cooperstandard": {
+    "company": "Cooper Standard",
+    "datacenter": "wd1",
+    "site": "CooperStandard",
+    "tenant": "cooperstandard"
   },
   "copart|wd12|copart": {
     "company": "Copart",
@@ -1265,6 +1283,12 @@
     "site": "mfcjh_jobs",
     "tenant": "manulife"
   },
+  "marmon|wd501|marmon_careers": {
+    "company": "Marmon Holdings",
+    "datacenter": "wd501",
+    "site": "Marmon_Careers",
+    "tenant": "marmon"
+  },
   "marvell|wd1|marvellcareers": {
     "company": "Marvell",
     "datacenter": "wd1",
@@ -1438,6 +1462,12 @@
     "datacenter": "wd1",
     "site": "ext_us",
     "tenant": "ncr"
+  },
+  "nc|wd108|nc_careers": {
+    "company": "State of North Carolina",
+    "datacenter": "wd108",
+    "site": "NC_Careers",
+    "tenant": "nc"
   },
   "nebraskablue|wd1|bcbsne": {
     "company": "BlueCross BlueShield of Nebraska",

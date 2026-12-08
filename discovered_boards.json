@@ -349,6 +349,11 @@
     "discovered_on": "2026-09-15",
     "jobs_at_discovery": 71
   },
+  "ashby:parspec": {
+    "company": "Parspec",
+    "discovered_on": "2026-12-08",
+    "jobs_at_discovery": 16
+  },
   "ashby:patreon": {
     "company": "Patreon",
     "discovered_on": "2026-10-20",
@@ -834,6 +839,11 @@
     "discovered_on": "2026-12-02",
     "jobs_at_discovery": 81
   },
+  "greenhouse:heartflowinc": {
+    "company": "Heartflow",
+    "discovered_on": "2026-12-08",
+    "jobs_at_discovery": 60
+  },
   "greenhouse:hivefinancialsystems": {
     "company": "Hive Financial Systems",
     "discovered_on": "2026-10-27",
@@ -1089,6 +1099,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 7
   },
+  "greenhouse:samsungresearchamericainternship": {
+    "company": "Samsung Research America",
+    "discovered_on": "2026-12-08",
+    "jobs_at_discovery": 10
+  },
   "greenhouse:schonfeld": {
     "company": "Schonfeld",
     "discovered_on": "2026-09-06",
@@ -1138,6 +1153,16 @@
     "company": "SK Hynix Memory Solution",
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 31
+  },
+  "greenhouse:smartsheetjobads": {
+    "company": "Smartsheet",
+    "discovered_on": "2026-12-08",
+    "jobs_at_discovery": 5
+  },
+  "greenhouse:smartsheetur": {
+    "company": "Smartsheet",
+    "discovered_on": "2026-12-08",
+    "jobs_at_discovery": 1
   },
   "greenhouse:solutions": {
     "company": "Cadence Solutions",
