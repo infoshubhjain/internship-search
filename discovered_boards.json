@@ -54,6 +54,11 @@
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 30
   },
+  "ashby:american-housing": {
+    "company": "The American Housing Corporation",
+    "discovered_on": "2026-12-09",
+    "jobs_at_discovery": 19
+  },
   "ashby:amplify": {
     "company": "Amplify",
     "discovered_on": "2026-10-20",
@@ -123,6 +128,11 @@
     "company": "Composio",
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 30
+  },
+  "ashby:cowboyspace": {
+    "company": "Cowboy Space Corp.",
+    "discovered_on": "2026-12-09",
+    "jobs_at_discovery": 64
   },
   "ashby:crusoe": {
     "company": "Crusoe",

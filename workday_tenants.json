@@ -887,6 +887,12 @@
     "site": "gehc_externalsite",
     "tenant": "gehc"
   },
+  "geico|wd1|external": {
+    "company": "GEICO",
+    "datacenter": "wd1",
+    "site": "External",
+    "tenant": "geico"
+  },
   "generac|wd5|external": {
     "company": "Generac",
     "datacenter": "wd5",
@@ -2158,6 +2164,12 @@
     "datacenter": "wd1",
     "site": "vuhl",
     "tenant": "veteransunited"
+  },
+  "viavisolutions|wd1|careers": {
+    "company": "Viavisolutions",
+    "datacenter": "wd1",
+    "site": "careers",
+    "tenant": "viavisolutions"
   },
   "visa|wd5|visa": {
     "company": "Visa",
