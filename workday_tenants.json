@@ -215,6 +215,12 @@
     "site": "alexion",
     "tenant": "astrazeneca"
   },
+  "astrazeneca|wd3|careers": {
+    "company": "AstraZeneca",
+    "datacenter": "wd3",
+    "site": "Careers",
+    "tenant": "astrazeneca"
+  },
   "astreya|wd5|life-at-astreya-opportunities": {
     "company": "Astreya",
     "datacenter": "wd5",
@@ -292,6 +298,12 @@
     "datacenter": "wd1",
     "site": "careers",
     "tenant": "basspro"
+  },
+  "baxter|wd1|baxter": {
+    "company": "Baxter International",
+    "datacenter": "wd1",
+    "site": "baxter",
+    "tenant": "baxter"
   },
   "bcbsks|wd1|external": {
     "company": "Blue Cross and Blue Shield of Kansas",
@@ -1157,6 +1169,12 @@
     "site": "ExternalSite",
     "tenant": "jainglobal"
   },
+  "jci|wd5|jci": {
+    "company": "Johnson Controls",
+    "datacenter": "wd5",
+    "site": "JCI",
+    "tenant": "jci"
+  },
   "jj|wd5|jj": {
     "company": "Johnson & Johnson",
     "datacenter": "wd5",
@@ -1679,6 +1697,12 @@
     "site": "Radiance_External",
     "tenant": "radiancetech"
   },
+  "rbc|wd3|externalprivatepostingstudents": {
+    "company": "Royal Bank of Canada",
+    "datacenter": "wd3",
+    "site": "ExternalPrivatePostingStudents",
+    "tenant": "rbc"
+  },
   "rbc|wd3|rbcearlytalent1": {
     "company": "Royal Bank of Canada",
     "datacenter": "wd3",
@@ -1726,6 +1750,12 @@
     "datacenter": "wd103",
     "site": "external",
     "tenant": "revvity"
+  },
+  "roche|wd3|roche-ext": {
+    "company": "Roche",
+    "datacenter": "wd3",
+    "site": "roche-ext",
+    "tenant": "roche"
   },
   "roche|wd3|rog-a2o-gene": {
     "company": "Genentech",

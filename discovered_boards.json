@@ -224,6 +224,11 @@
     "discovered_on": "2026-10-30",
     "jobs_at_discovery": 18
   },
+  "ashby:goaly": {
+    "company": "Goaly",
+    "discovered_on": "2026-12-10",
+    "jobs_at_discovery": 10
+  },
   "ashby:goodlord": {
     "company": "Goodlord",
     "discovered_on": "2026-10-13",
@@ -778,6 +783,11 @@
     "company": "Five Rings",
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 16
+  },
+  "greenhouse:forwardnetworks": {
+    "company": "Forward Networks",
+    "discovered_on": "2026-12-10",
+    "jobs_at_discovery": 25
   },
   "greenhouse:freeformfuturecorp": {
     "company": "Freeform",
