@@ -845,6 +845,12 @@
     "site": "FNBCORP",
     "tenant": "fnbcorp"
   },
+  "formfactor|wd1|ffi-careers": {
+    "company": "FormFactor",
+    "datacenter": "wd1",
+    "site": "FFI-Careers",
+    "tenant": "formfactor"
+  },
   "freddiemac|wd5|external": {
     "company": "Freddiemac",
     "datacenter": "wd5",

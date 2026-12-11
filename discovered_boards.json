@@ -544,6 +544,11 @@
     "discovered_on": "2026-10-22",
     "jobs_at_discovery": 3
   },
+  "ashby:winklevosscapital": {
+    "company": "Winklevoss Capital",
+    "discovered_on": "2026-12-11",
+    "jobs_at_discovery": 4
+  },
   "ashby:withpace": {
     "company": "Pace",
     "discovered_on": "2026-09-15",
@@ -824,6 +829,11 @@
     "discovered_on": "2026-09-18",
     "jobs_at_discovery": 11
   },
+  "greenhouse:geniussports": {
+    "company": "Genius Sports",
+    "discovered_on": "2026-12-11",
+    "jobs_at_discovery": 32
+  },
   "greenhouse:gitai": {
     "company": "GITAI",
     "discovered_on": "2026-09-30",
@@ -1048,6 +1058,11 @@
     "company": "Perpay",
     "discovered_on": "2026-09-21",
     "jobs_at_discovery": 18
+  },
+  "greenhouse:planetlabs": {
+    "company": "Planet Labs",
+    "discovered_on": "2026-12-11",
+    "jobs_at_discovery": 122
   },
   "greenhouse:podium81": {
     "company": "Podium",
