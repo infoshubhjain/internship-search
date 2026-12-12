@@ -2033,6 +2033,12 @@
     "site": "Careers",
     "tenant": "thales"
   },
+  "theclearinghouse|wd108|theclearinghouse": {
+    "company": "The Clearing House",
+    "datacenter": "wd108",
+    "site": "TheClearingHouse",
+    "tenant": "theclearinghouse"
+  },
   "thehartford|wd5|careers_external": {
     "company": "The Hartford",
     "datacenter": "wd5",
