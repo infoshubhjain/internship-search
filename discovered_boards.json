@@ -499,6 +499,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 88
   },
+  "ashby:terranova": {
+    "company": "Terranova",
+    "discovered_on": "2026-12-13",
+    "jobs_at_discovery": 14
+  },
   "ashby:tessera-labs": {
     "company": "Tessera Labs",
     "discovered_on": "2026-10-15",
