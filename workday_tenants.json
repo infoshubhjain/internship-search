@@ -1133,6 +1133,12 @@
     "site": "external",
     "tenant": "intel"
   },
+  "invenergyllc|wd1|invenergycareers": {
+    "company": "Invenergy",
+    "datacenter": "wd1",
+    "site": "invenergycareers",
+    "tenant": "invenergyllc"
+  },
   "invesco|wd1|ivz": {
     "company": "Invesco",
     "datacenter": "wd1",
