@@ -1325,6 +1325,12 @@
     "site": "Marmon_Careers",
     "tenant": "marmon"
   },
+  "marmon|wd501|marmon_internships": {
+    "company": "Marmon Holdings",
+    "datacenter": "wd501",
+    "site": "Marmon_Internships",
+    "tenant": "marmon"
+  },
   "marvell|wd1|marvellcareers": {
     "company": "Marvell",
     "datacenter": "wd1",
@@ -1673,6 +1679,12 @@
     "site": "ptc",
     "tenant": "ptc"
   },
+  "pwc|wd3|global_campus_careers": {
+    "company": "PricewaterhouseCoopers (PwC)",
+    "datacenter": "wd3",
+    "site": "Global_Campus_Careers",
+    "tenant": "pwc"
+  },
   "pwc|wd3|us_entry_level_careers": {
     "company": "PricewaterhouseCoopers (PwC)",
     "datacenter": "wd3",
@@ -1887,6 +1899,12 @@
     "company": "Snap",
     "datacenter": "wd1",
     "site": "snap",
+    "tenant": "snapchat"
+  },
+  "snapchat|wd1|sourced": {
+    "company": "Snap",
+    "datacenter": "wd1",
+    "site": "sourced",
     "tenant": "snapchat"
   },
   "snc|wd1|snc_external_career_site": {

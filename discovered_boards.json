@@ -49,6 +49,11 @@
     "discovered_on": "2026-10-16",
     "jobs_at_discovery": 43
   },
+  "ashby:airspace-intelligence.com": {
+    "company": "Air Space Intelligence",
+    "discovered_on": "2026-12-16",
+    "jobs_at_discovery": 38
+  },
   "ashby:allen-control-systems": {
     "company": "Allen Control Systems",
     "discovered_on": "2026-10-24",
@@ -463,6 +468,11 @@
     "company": "Shield AI",
     "discovered_on": "2026-11-11",
     "jobs_at_discovery": 707
+  },
+  "ashby:silnahealth.com": {
+    "company": "Silna Health",
+    "discovered_on": "2026-12-16",
+    "jobs_at_discovery": 12
   },
   "ashby:skydio": {
     "company": "Skydio",
@@ -1413,6 +1423,11 @@
     "company": "EP Wealth Advisors",
     "discovered_on": "2026-11-21",
     "jobs_at_discovery": 50
+  },
+  "lever:esrtreit": {
+    "company": "Empire State Realty Trust",
+    "discovered_on": "2026-12-16",
+    "jobs_at_discovery": 17
   },
   "lever:futo-org": {
     "company": "FUTO",
