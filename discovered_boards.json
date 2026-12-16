@@ -124,6 +124,11 @@
     "discovered_on": "2026-10-19",
     "jobs_at_discovery": 293
   },
+  "ashby:cobot": {
+    "company": "Collaborative Robotics",
+    "discovered_on": "2026-12-16",
+    "jobs_at_discovery": 21
+  },
   "ashby:commure": {
     "company": "Commure",
     "discovered_on": "2026-09-12",
