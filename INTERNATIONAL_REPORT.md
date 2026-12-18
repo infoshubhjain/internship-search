@@ -1,6 +1,6 @@
 # International Summer 2027 Internships
 
-_Generated 2026-12-17 · 159 live opportunities from 56 company boards_
+_Generated 2026-12-18 · 162 live opportunities from 57 company boards_
 
 Candidate: UIUC CS sophomore, graduating May 2028, Indian citizen on F-1 in the US.
 Scope: paid Summer 2027 internships outside the United States.
@@ -65,7 +65,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
 - **Apply** https://jobs.ashbyhq.com/the-exploration-company/bdb17a37-2330-4893-87ba-9ca342bb0748
 
-## 👀 Investigate Further  (125)
+## 👀 Investigate Further  (126)
 
 ### IMC — Deep Learning Research Intern - 2027 - Sydney
 
@@ -456,7 +456,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; English working environment unconfirmed
 - **Apply** https://www.asana.com/jobs/apply/8443383?gh_jid=8443383
 
-### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Connected Vehicle Platform (April - September 2027) 🆕
+### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Connected Vehicle Platform (April - September 2027)
 
 - **Location** Berlin, Germany  ·  **Category** Software Engineering  ·  **Score** 78/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
@@ -466,7 +466,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; English working environment unconfirmed
 - **Apply** https://jobs.ashbyhq.com/rivianvw.tech/83dd563e-2fc2-433d-9c17-addfd23b57b3
 
-### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Infotainment HMI Systems (April - September 2027) 🆕
+### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Infotainment HMI Systems (April - September 2027)
 
 - **Location** Berlin, Germany  ·  **Category** Software Engineering  ·  **Score** 78/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
@@ -476,7 +476,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; English working environment unconfirmed
 - **Apply** https://jobs.ashbyhq.com/rivianvw.tech/1f92ceaf-9471-4089-b52a-1e0abba4054c
 
-### Rivian and Volkswagen Group Technologies — Factory Software Integration Engineering Intern (April - September 2027) 🆕
+### Rivian and Volkswagen Group Technologies — Factory Software Integration Engineering Intern (April - September 2027)
 
 - **Location** Berlin, Germany  ·  **Category** Software Engineering  ·  **Score** 78/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
@@ -486,7 +486,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; English working environment unconfirmed
 - **Apply** https://jobs.ashbyhq.com/rivianvw.tech/d825e285-9a30-45f3-bd33-92658d8565d3
 
-### Rivian and Volkswagen Group Technologies — Software Integration Engineering Intern (April 2027 - September 2027) 🆕
+### Rivian and Volkswagen Group Technologies — Software Integration Engineering Intern (April 2027 - September 2027)
 
 - **Location** Berlin, Germany  ·  **Category** Software Engineering  ·  **Score** 78/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
@@ -713,7 +713,7 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; not confirmed as a Summer 2027 posting
 - **Apply** https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d
 
-### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Build & Developer Infrastructure (April - September 2027) 🆕
+### Rivian and Volkswagen Group Technologies — Software Engineering Intern – Build & Developer Infrastructure (April - September 2027)
 
 - **Location** Berlin, Germany  ·  **Category** Cloud / DevOps / Infrastructure  ·  **Score** 75/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
@@ -921,16 +921,6 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; appears to target PhD candidates; not confirmed as a Summer 2027 posting
 - **Apply** https://www.tower-research.com/open-positions/?gh_jid=8168634
 
-### Bmo — Junior Cloud Engineer, Summer 2027 (Co-op/Internship) - 16 months
-
-- **Location** Toronto, Canada  ·  **Category** Cloud / DevOps / Infrastructure  ·  **Score** 72/100
-- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
-- **Route** Co-op / internship work permit; often needs the placement to be degree-required
-- **Paid** Yes  ·  **English** Yes  ·  **Status** Open
-- **Why it fits** Cloud / DevOps / Infrastructure role in Canada; visa route exists (Co-op / internship work permit); paid; explicitly Summer 2027
-- **Barriers** work authorization unstated - confirm before investing time
-- **Apply** https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/Junior-Cloud-Engineer--Summer-2027--Co-op-Internship----16-months_R260029417
-
 ### Engineers Gate — Quantitative Research Intern
 
 - **Location** Singapore  ·  **Category** Quantitative Technology  ·  **Score** 72/100
@@ -980,16 +970,6 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Why it fits** Cybersecurity role in United Kingdom; visa route exists (Government Authorised Exchange (Tier 5 / GAE) covers student internships); explicitly Summer 2027
 - **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed
 - **Apply** https://job-boards.greenhouse.io/dvtrading/jobs/4736603005
-
-### Salesforce — Software Engineering Apprentice
-
-- **Location** Ireland - Dublin, Ireland  ·  **Category** Software Engineering  ·  **Score** 71/100
-- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
-- **Route** Atypical Working Scheme covers short internships for non-EEA students
-- **Paid** Not publicly disclosed  ·  **English** Yes  ·  **Status** Open (cycle unconfirmed)
-- **Why it fits** Software Engineering role in Ireland; visa route exists (Atypical Working Scheme covers short internships for non-EEA students)
-- **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; not confirmed as a Summer 2027 posting
-- **Apply** https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369472-2
 
 ### Engineers Gate — Quantitative Research Intern
 
@@ -1056,6 +1036,24 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time
 - **Apply** https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1
 
+### ABB — Project Engineering Intern 🆕
+
+- **Location** Apodaca, Mexico  ·  **Category** Software Engineering  ·  **Score** 69/100
+- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
+- **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
+- **Why it fits** Software Engineering role in Mexico
+- **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
+- **Apply** https://abb.wd3.myworkdayjobs.com/external_career_page/job/Apodaca-Nuevo-Len-Mexico/Project-Engineering-Intern_JR00053906
+
+### ABB — Software Intern-AI Agent
+
+- **Location** Shanghai, China  ·  **Category** Machine Learning / AI  ·  **Score** 69/100
+- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
+- **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
+- **Why it fits** Machine Learning / AI role in China
+- **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
+- **Apply** https://abb.wd3.myworkdayjobs.com/external_career_page/job/Shanghai-Shanghai-China/Software-Intern-AI-Agent_JR00053832
+
 ### DV Trading — 2027 Software Developer Intern  (DV QES)
 
 - **Location** Hong Kong  ·  **Category** Software Engineering  ·  **Score** 69/100
@@ -1082,16 +1080,6 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Why it fits** Software Engineering role in South Korea
 - **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
 - **Apply** https://job-boards.greenhouse.io/moloco/jobs/8007407003
-
-### Motorola — GenAI & Machine Learning Intern 🆕
-
-- **Location** Bangalore offsite, India  ·  **Category** Machine Learning / AI  ·  **Score** 69/100
-- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
-- **Route** Home country - no visa needed
-- **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
-- **Why it fits** Machine Learning / AI role in India; visa route exists (Home country - no visa needed)
-- **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
-- **Apply** https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256
 
 ### Point72 — 2027 MI Data Research & AI Intern - APAC
 
@@ -1186,14 +1174,35 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; appears to target PhD candidates
 - **Apply** https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101
 
-### Motorola — Intern Frontend Developer 🆕
+### Niantic Spatial — PhD Localization Research Intern  🆕
 
-- **Location** Krakow, Poland  ·  **Category** Frontend Engineering  ·  **Score** 67/100
+- **Location** London, United Kingdom  ·  **Category** Research  ·  **Score** 67/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
-- **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
-- **Why it fits** Frontend Engineering role in Poland
-- **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
-- **Apply** https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621
+- **Route** Government Authorised Exchange (Tier 5 / GAE) covers student internships
+- **Paid** Yes  ·  **English** Yes  ·  **Status** Open
+- **Why it fits** Research role in United Kingdom; visa route exists (Government Authorised Exchange (Tier 5 / GAE) covers student internships); paid; explicitly Summer 2027
+- **Barriers** work authorization unstated - confirm before investing time; appears to target PhD candidates
+- **Apply** https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a
+
+### Niantic Spatial — PhD Reconstruction Research Intern  🆕
+
+- **Location** London, United Kingdom  ·  **Category** Research  ·  **Score** 67/100
+- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
+- **Route** Government Authorised Exchange (Tier 5 / GAE) covers student internships
+- **Paid** Yes  ·  **English** Yes  ·  **Status** Open
+- **Why it fits** Research role in United Kingdom; visa route exists (Government Authorised Exchange (Tier 5 / GAE) covers student internships); paid; explicitly Summer 2027
+- **Barriers** work authorization unstated - confirm before investing time; appears to target PhD candidates
+- **Apply** https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d
+
+### Niantic Spatial — PhD Research Intern  🆕
+
+- **Location** London, United Kingdom  ·  **Category** Research  ·  **Score** 67/100
+- **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
+- **Route** Government Authorised Exchange (Tier 5 / GAE) covers student internships
+- **Paid** Yes  ·  **English** Yes  ·  **Status** Open
+- **Why it fits** Research role in United Kingdom; visa route exists (Government Authorised Exchange (Tier 5 / GAE) covers student internships); paid; explicitly Summer 2027
+- **Barriers** work authorization unstated - confirm before investing time; appears to target PhD candidates
+- **Apply** https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f
 
 ### Graviton Research Capital LLP — Quantitative Researcher PhD - 2027 Internship 
 
@@ -1272,14 +1281,14 @@ Scope: paid Summer 2027 internships outside the United States.
 
 ### Plexus — Intern – Hardware Engineer
 
-- **Location** Guadalajara, Mexico  ·  **Category** Hardware / Embedded  ·  **Score** 60/100
+- **Location** Guadalajara, Mexico  ·  **Category** Hardware / Embedded  ·  **Score** 56/100
 - **Visa** B - Potentially eligible, needs checking — no work-authorization statement found; eligibility must be confirmed
 - **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
 - **Why it fits** Hardware / Embedded role in Mexico
 - **Barriers** work authorization unstated - confirm before investing time; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
 - **Apply** https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Guadalajara-Mexico/Intern---Hardware-Engineer_R043481
 
-## ⚠️ Work Authorization Barrier  (28)
+## ⚠️ Work Authorization Barrier  (30)
 
 ### Addepar — Portfolio Data Analyst Intern - Summer 2027
 
@@ -1298,6 +1307,15 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Why it fits** Software Engineering role in United Kingdom; explicitly Summer 2027
 - **Barriers** local work authorization likely required; compensation not publicly disclosed
 - **Apply** https://job-boards.greenhouse.io/addepar1/jobs/8927507002
+
+### Amperesand — Firmware Intern  🆕
+
+- **Location** Singapore  ·  **Category** Hardware / Embedded  ·  **Score** 40/100
+- **Visa** C - Local work authorization likely required — citizenship or PR required
+- **Paid** Yes  ·  **English** Yes  ·  **Status** Open (cycle unconfirmed)
+- **Why it fits** Hardware / Embedded role in Singapore; paid
+- **Barriers** local work authorization likely required; not confirmed as a Summer 2027 posting
+- **Apply** https://job-boards.greenhouse.io/amperesand/jobs/4113043009
 
 ### Amperesand — Full Stack Software Engineering Intern
 
@@ -1370,6 +1388,15 @@ Scope: paid Summer 2027 internships outside the United States.
 - **Why it fits** Software Engineering role in United Kingdom; explicitly Summer 2027
 - **Barriers** local work authorization likely required; compensation not publicly disclosed
 - **Apply** https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995790101
+
+### Clera — AI Engineering Intern 🆕
+
+- **Location** Munich, Germany  ·  **Category** Machine Learning / AI  ·  **Score** 40/100
+- **Visa** C - Local work authorization likely required — sponsorship not available
+- **Paid** Not publicly disclosed  ·  **English** Unclear  ·  **Status** Open (cycle unconfirmed)
+- **Why it fits** Machine Learning / AI role in Germany
+- **Barriers** local work authorization likely required; compensation not publicly disclosed; English working environment unconfirmed; not confirmed as a Summer 2027 posting
+- **Apply** https://jobs.ashbyhq.com/Clera/8ac1ca93-b14d-4005-b7ae-a530a328a0b7
 
 ### Glencore UK — Glencore – 2027 Industrial Placement Programme – Commercial Engineering
 
