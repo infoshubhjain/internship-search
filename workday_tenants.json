@@ -35,6 +35,12 @@
     "site": "external",
     "tenant": "aero"
   },
+  "aggreko|wd3|aggreko_careers_1": {
+    "company": "Aggreko",
+    "datacenter": "wd3",
+    "site": "aggreko_careers_1",
+    "tenant": "aggreko"
+  },
   "ag|wd3|airbus": {
     "company": "Airbus",
     "datacenter": "wd3",
@@ -358,6 +364,12 @@
     "datacenter": "wd1",
     "site": "EXTERNAL_CAREERS",
     "tenant": "boeing"
+  },
+  "bostondynamics|wd1|boston_dynamics": {
+    "company": "Boston Dynamics",
+    "datacenter": "wd1",
+    "site": "Boston_Dynamics",
+    "tenant": "bostondynamics"
   },
   "bpinternational|wd3|bpearlycareers": {
     "company": "BP",
@@ -1420,6 +1432,12 @@
     "datacenter": "wd1",
     "site": "msbcareers",
     "tenant": "midlandsb"
+  },
+  "millerknoll|wd1|millerknoll": {
+    "company": "MillerKnoll",
+    "datacenter": "wd1",
+    "site": "MillerKnoll",
+    "tenant": "millerknoll"
   },
   "mksinst|wd1|mkscareersuniversity": {
     "company": "Mksinst",

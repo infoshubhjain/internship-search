@@ -1,4 +1,9 @@
 {
+  "ashby:Clera": {
+    "company": "Clera",
+    "discovered_on": "2026-12-19",
+    "jobs_at_discovery": 305
+  },
   "ashby:Commure": {
     "company": "Commure",
     "discovered_on": "2026-09-12",
@@ -278,6 +283,11 @@
     "company": "Homebase",
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 21
+  },
+  "ashby:hudson-pacific-properties": {
+    "company": "Hudson Pacific Properties",
+    "discovered_on": "2026-12-19",
+    "jobs_at_discovery": 14
   },
   "ashby:hypercubic": {
     "company": "Hypercubic",
@@ -598,6 +608,11 @@
     "company": "AiDASH",
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 17
+  },
+  "greenhouse:ambiqmicroinc": {
+    "company": "Ambiq Micro, Inc.",
+    "discovered_on": "2026-12-19",
+    "jobs_at_discovery": 45
   },
   "greenhouse:amca": {
     "company": "Amca",
@@ -1468,6 +1483,11 @@
     "company": "Matillion",
     "discovered_on": "2026-11-11",
     "jobs_at_discovery": 19
+  },
+  "lever:mirego": {
+    "company": "Mirego",
+    "discovered_on": "2026-12-19",
+    "jobs_at_discovery": 7
   },
   "lever:multiplylabs": {
     "company": "Multiply Labs",
