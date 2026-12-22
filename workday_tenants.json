@@ -1517,6 +1517,12 @@
     "site": "Nationwide_Career",
     "tenant": "nationwide"
   },
+  "ncr|wd1|ext_non_us": {
+    "company": "NCR Voyix",
+    "datacenter": "wd1",
+    "site": "ext_non_us",
+    "tenant": "ncr"
+  },
   "ncr|wd1|ext_us": {
     "company": "NCR Voyix",
     "datacenter": "wd1",
