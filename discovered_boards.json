@@ -739,6 +739,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 6
   },
+  "greenhouse:cylndrstudios": {
+    "company": "CYLNDR Studios",
+    "discovered_on": "2026-12-23",
+    "jobs_at_discovery": 5
+  },
   "greenhouse:deeplocal": {
     "company": "Deeplocal",
     "discovered_on": "2026-11-07",
@@ -1298,6 +1303,11 @@
     "company": "Tanium",
     "discovered_on": "2026-09-11",
     "jobs_at_discovery": 48
+  },
+  "greenhouse:tapestryenergy": {
+    "company": "Tapestry",
+    "discovered_on": "2026-12-23",
+    "jobs_at_discovery": 26
   },
   "greenhouse:tenet3": {
     "company": "Tenet3",

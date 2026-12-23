@@ -335,6 +335,12 @@
     "site": "Blackstone_Campus_Careers",
     "tenant": "blackstone"
   },
+  "bloomenergy|wd1|bloomenergycareers": {
+    "company": "Bloom Energy",
+    "datacenter": "wd1",
+    "site": "bloomenergycareers",
+    "tenant": "bloomenergy"
+  },
   "bmo|wd3|campus": {
     "company": "Bmo",
     "datacenter": "wd3",
@@ -478,6 +484,12 @@
     "datacenter": "wd5",
     "site": "centene_external",
     "tenant": "centene"
+  },
+  "centrica|wd3|centrica": {
+    "company": "Centrica",
+    "datacenter": "wd3",
+    "site": "Centrica",
+    "tenant": "centrica"
   },
   "chartermfg|wd5|charter_careers": {
     "company": "Charter Manufacturing",
@@ -802,6 +814,12 @@
     "datacenter": "wd108",
     "site": "search",
     "tenant": "expedia"
+  },
+  "faithtechnologies|wd1|fti": {
+    "company": "Faith Technologies",
+    "datacenter": "wd1",
+    "site": "fti",
+    "tenant": "faithtechnologies"
   },
   "fanniemae|wd1|fanniemaecareers": {
     "company": "Fannie Mae",
@@ -1631,6 +1649,12 @@
     "site": "PacificLifeCareers",
     "tenant": "pacificlife"
   },
+  "pae|wd1|amentum_careers": {
+    "company": "Amentum",
+    "datacenter": "wd1",
+    "site": "amentum_careers",
+    "tenant": "pae"
+  },
   "papajohns|wd1|papajohnscareers": {
     "company": "Papa John's",
     "datacenter": "wd1",
@@ -1684,6 +1708,12 @@
     "datacenter": "wd504",
     "site": "Plexus_Careers",
     "tenant": "plexus"
+  },
+  "pnc|wd5|external": {
+    "company": "PNC Financial Services",
+    "datacenter": "wd5",
+    "site": "External",
+    "tenant": "pnc"
   },
   "poet|wd1|poet": {
     "company": "Poet",
