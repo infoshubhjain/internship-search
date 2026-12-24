@@ -323,6 +323,12 @@
     "site": "BCI_Careers",
     "tenant": "bci"
   },
+  "bdo|wd3|bdo": {
+    "company": "BDO Canada",
+    "datacenter": "wd3",
+    "site": "BDO",
+    "tenant": "bdo"
+  },
   "biibhr|wd3|external": {
     "company": "Biogen",
     "datacenter": "wd3",
