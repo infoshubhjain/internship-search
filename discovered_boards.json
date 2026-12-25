@@ -799,6 +799,11 @@
     "discovered_on": "2026-11-24",
     "jobs_at_discovery": 17
   },
+  "greenhouse:eginterns": {
+    "company": "Internships",
+    "discovered_on": "2026-12-25",
+    "jobs_at_discovery": 1
+  },
   "greenhouse:elementbiosciences": {
     "company": "Element Biosciences",
     "discovered_on": "2026-12-22",

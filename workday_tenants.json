@@ -401,6 +401,12 @@
     "site": "bms",
     "tenant": "bristolmyerssquibb"
   },
+  "brooklynpubliclibrary|wd12|bpl": {
+    "company": "Brooklyn Public Library",
+    "datacenter": "wd12",
+    "site": "BPL",
+    "tenant": "brooklynpubliclibrary"
+  },
   "brunswick|wd1|search": {
     "company": "Brunswick",
     "datacenter": "wd1",
@@ -1918,6 +1924,12 @@
     "datacenter": "wd5",
     "site": "Careers",
     "tenant": "sallie-mae"
+  },
+  "sargentlundy|wd503|sargentlundycareers": {
+    "company": "Sargentlundy",
+    "datacenter": "wd503",
+    "site": "SargentLundyCareers",
+    "tenant": "sargentlundy"
   },
   "selinc|wd1|sel": {
     "company": "Schweitzer Engineering Laboratories",
