@@ -773,6 +773,12 @@
     "site": "search",
     "tenant": "dukeenergy"
   },
+  "dwyeromega|wd503|dwyeromega": {
+    "company": "DwyerOmega",
+    "datacenter": "wd503",
+    "site": "DwyerOmega",
+    "tenant": "dwyeromega"
+  },
   "echo|wd1|echo_logistics": {
     "company": "Echo Global Logistics",
     "datacenter": "wd1",
@@ -1175,6 +1181,12 @@
     "site": "external",
     "tenant": "intel"
   },
+  "intuitivemachines|wd115|lanterisspace": {
+    "company": "Lanteris Space Systems",
+    "datacenter": "wd115",
+    "site": "lanterisspace",
+    "tenant": "intuitivemachines"
+  },
   "invenergyllc|wd1|invenergycareers": {
     "company": "Invenergy",
     "datacenter": "wd1",
@@ -1462,6 +1474,12 @@
     "datacenter": "wd1",
     "site": "msbcareers",
     "tenant": "midlandsb"
+  },
+  "mii|wd5|mitekinterns": {
+    "company": "MiTek",
+    "datacenter": "wd5",
+    "site": "MiTekInterns",
+    "tenant": "mii"
   },
   "millerknoll|wd1|millerknoll": {
     "company": "MillerKnoll",
@@ -1817,6 +1835,12 @@
     "site": "Careers",
     "tenant": "regeneron"
   },
+  "regeneron|wd1|us_only_university_relations_career": {
+    "company": "Regeneron Pharmaceuticals",
+    "datacenter": "wd1",
+    "site": "us_only_university_relations_career",
+    "tenant": "regeneron"
+  },
   "regions|wd5|regions_careers": {
     "company": "Regions Bank",
     "datacenter": "wd5",
@@ -1882,6 +1906,12 @@
     "datacenter": "wd1",
     "site": "RSMCareers",
     "tenant": "rsm"
+  },
+  "ruan|wd5|ruan_careers": {
+    "company": "Ruan",
+    "datacenter": "wd5",
+    "site": "ruan_careers",
+    "tenant": "ruan"
   },
   "ryan|wd1|ryancareers": {
     "company": "Ryan",
@@ -2319,6 +2349,12 @@
     "company": "Visa",
     "datacenter": "wd5",
     "site": "visa_early_careers",
+    "tenant": "visa"
+  },
+  "visa|wd5|visa_talent_portal": {
+    "company": "Visa",
+    "datacenter": "wd5",
+    "site": "Visa_Talent_Portal",
     "tenant": "visa"
   },
   "vsp|wd1|vspvisioncareers": {
