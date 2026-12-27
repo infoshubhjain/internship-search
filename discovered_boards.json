@@ -719,6 +719,11 @@
     "discovered_on": "2026-09-06",
     "jobs_at_discovery": 8
   },
+  "greenhouse:clear": {
+    "company": "CLEAR",
+    "discovered_on": "2026-12-27",
+    "jobs_at_discovery": 74
+  },
   "greenhouse:compeerfinancial": {
     "company": "Compeer Financial",
     "discovered_on": "2026-09-06",
