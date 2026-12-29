@@ -104,6 +104,11 @@
     "discovered_on": "2026-09-11",
     "jobs_at_discovery": 39
   },
+  "ashby:beli": {
+    "company": "Beli",
+    "discovered_on": "2026-12-29",
+    "jobs_at_discovery": 12
+  },
   "ashby:benchling": {
     "company": "Benchling",
     "discovered_on": "2026-11-23",
@@ -153,6 +158,11 @@
     "company": "Crusoe",
     "discovered_on": "2026-10-22",
     "jobs_at_discovery": 345
+  },
+  "ashby:cypherpunk": {
+    "company": "Cypherpunk",
+    "discovered_on": "2026-12-29",
+    "jobs_at_discovery": 5
   },
   "ashby:cyvl": {
     "company": "Cyvl",
@@ -1473,6 +1483,11 @@
     "company": "CLO Virtual Fashion",
     "discovered_on": "2026-12-24",
     "jobs_at_discovery": 26
+  },
+  "lever:cologix": {
+    "company": "Cologix",
+    "discovered_on": "2026-12-29",
+    "jobs_at_discovery": 17
   },
   "lever:epwealth": {
     "company": "EP Wealth Advisors",
