@@ -1649,6 +1649,12 @@
     "site": "OCLC_Careers",
     "tenant": "oclc"
   },
+  "omers|wd3|omers_external": {
+    "company": "OMERS",
+    "datacenter": "wd3",
+    "site": "omers_external",
+    "tenant": "omers"
+  },
   "oshkoshcorporation|wd5|oshkosh": {
     "company": "Oshkoshcorporation",
     "datacenter": "wd5",

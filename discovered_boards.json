@@ -64,6 +64,11 @@
     "discovered_on": "2026-10-24",
     "jobs_at_discovery": 30
   },
+  "ashby:altis": {
+    "company": "Altis",
+    "discovered_on": "2026-12-30",
+    "jobs_at_discovery": 8
+  },
   "ashby:american-housing": {
     "company": "The American Housing Corporation",
     "discovered_on": "2026-12-09",
@@ -1243,6 +1248,11 @@
     "company": "SharkNinja",
     "discovered_on": "2026-11-24",
     "jobs_at_discovery": 164
+  },
+  "greenhouse:sharpelectronics": {
+    "company": "Sharp Electronics",
+    "discovered_on": "2026-12-30",
+    "jobs_at_discovery": 42
   },
   "greenhouse:sigmacomputing": {
     "company": "Sigma Computing",
