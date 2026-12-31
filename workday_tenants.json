@@ -1061,6 +1061,12 @@
     "site": "guidestone",
     "tenant": "guidestone"
   },
+  "haemonetics|wd5|hae": {
+    "company": "Haemonetics",
+    "datacenter": "wd5",
+    "site": "HAE",
+    "tenant": "haemonetics"
+  },
   "haier|wd3|ge_appliances": {
     "company": "GE Appliances",
     "datacenter": "wd3",
@@ -2273,6 +2279,12 @@
     "site": "Uline_Careers",
     "tenant": "uline"
   },
+  "united|wd108|direct_apply": {
+    "company": "United Airlines",
+    "datacenter": "wd108",
+    "site": "Direct_Apply",
+    "tenant": "united"
+  },
   "unum|wd1|external": {
     "company": "Unum Group",
     "datacenter": "wd1",
@@ -2433,6 +2445,12 @@
     "company": "Blizzard Entertainment",
     "datacenter": "wd1",
     "site": "Blizzard_External_Careers",
+    "tenant": "xboxgaming"
+  },
+  "xboxgaming|wd1|external": {
+    "company": "Activision-Blizzard",
+    "datacenter": "wd1",
+    "site": "External",
     "tenant": "xboxgaming"
   },
   "xcelenergy|wd1|external": {
